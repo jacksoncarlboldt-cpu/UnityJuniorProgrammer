@@ -951,22 +951,6 @@ MonoBehaviour:
       m_Groups: 
       m_Action: Move
       m_Flags: 4
-    - m_Name: up
-      m_Id: 8a18addf-bbab-4323-8380-0d631ad84a58
-      m_Path: <Keyboard>/upArrow
-      m_Interactions: 
-      m_Processors: 
-      m_Groups: 
-      m_Action: Move
-      m_Flags: 8
-    - m_Name: down
-      m_Id: 29d1f2d2-855a-4696-a30d-bf6b1467064f
-      m_Path: <Keyboard>/downArrow
-      m_Interactions: 
-      m_Processors: 
-      m_Groups: 
-      m_Action: Move
-      m_Flags: 8
     - m_Name: left
       m_Id: b8aca459-e970-4a7a-8091-4038d73fe494
       m_Path: <Keyboard>/leftArrow
@@ -991,22 +975,6 @@ MonoBehaviour:
       m_Groups: 
       m_Action: Move
       m_Flags: 4
-    - m_Name: up
-      m_Id: 2e1eadc0-15ce-4565-9e64-9735dd404295
-      m_Path: <Keyboard>/w
-      m_Interactions: 
-      m_Processors: 
-      m_Groups: 
-      m_Action: Move
-      m_Flags: 8
-    - m_Name: down
-      m_Id: dc478db7-7ff2-4d0e-828f-afe97c01723c
-      m_Path: <Keyboard>/s
-      m_Interactions: 
-      m_Processors: 
-      m_Groups: 
-      m_Action: Move
-      m_Flags: 8
     - m_Name: left
       m_Id: 61800554-ce51-4883-844f-b7128d10d4f7
       m_Path: <Keyboard>/a
@@ -1025,6 +993,7 @@ MonoBehaviour:
       m_Flags: 8
     m_Flags: 0
     m_Priority: 0
+  moveInput: {x: 0, y: 0}
 --- !u!1001 &1899624147
 PrefabInstance:
   m_ObjectHideFlags: 0
